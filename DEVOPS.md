@@ -1,4 +1,12 @@
+
+# DevOps vs CI/CD
+
+## Arch Diagram
+
+<img width="591" height="392" alt="image" src="https://github.com/user-attachments/assets/5082eac0-1ae0-48ac-a910-276aaa6bbd6f" />
+
 ## Business / Stakeholder Perspective (High-Level) ##
+
 ### Development Team (Dev):
 
 Builds the product (React frontend, Node.js backend, Postgres database).
@@ -112,3 +120,11 @@ Collaboration: Shared dashboards, feedback loops between Dev and Ops.
 Business View: DevOps = collaboration + automation → faster, safer releases. CI/CD = automated pipeline delivering value quickly.
 
 Technical View: DevOps = IaC + monitoring + shared responsibility. CI/CD = GitHub Actions (or similar) automating build, test, deploy to GCE VM.
+
+# Roles and Responsibility
+
+<img width="578" height="382" alt="image" src="https://github.com/user-attachments/assets/6075109a-d40b-4f51-852a-660049604652" />
+
+<img width="748" height="402" alt="image" src="https://github.com/user-attachments/assets/d3ad4be6-e55a-43e6-9c49-3abb76c89e8b" />
+
+This diagram helps both technical and business stakeholders understand who does what, which tools are involved, and how DevOps + CI/CD enable smooth, automated delivery.
